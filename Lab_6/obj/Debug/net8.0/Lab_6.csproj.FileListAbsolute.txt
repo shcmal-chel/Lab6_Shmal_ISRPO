@@ -1,0 +1,14 @@
+H:\Колледж\ИСРПО\Lab_6\bin\Debug\net8.0\Lab_6.exe
+H:\Колледж\ИСРПО\Lab_6\bin\Debug\net8.0\Lab_6.deps.json
+H:\Колледж\ИСРПО\Lab_6\bin\Debug\net8.0\Lab_6.runtimeconfig.json
+H:\Колледж\ИСРПО\Lab_6\bin\Debug\net8.0\Lab_6.dll
+H:\Колледж\ИСРПО\Lab_6\bin\Debug\net8.0\Lab_6.pdb
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.GeneratedMSBuildEditorConfig.editorconfig
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.AssemblyInfoInputs.cache
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.AssemblyInfo.cs
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.csproj.CoreCompileInputs.cache
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.dll
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\refint\Lab_6.dll
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.pdb
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\Lab_6.genruntimeconfig.cache
+H:\Колледж\ИСРПО\Lab_6\obj\Debug\net8.0\ref\Lab_6.dll
